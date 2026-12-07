@@ -51,7 +51,6 @@ An earlier Unity VR project, with a project overview and a downloadable build. T
 
 | Site | What you'll find |
 | --- | --- |
-| [Portfolio & Unity resources](https://h-bole.github.io/H-Bole.io/) | Creative work and Unity resources |
 | [Film Rating Archive](https://h-bole.github.io/dengying-rating-archive/) | Films, ratings, and revision history |
 | [AI Character Studio](https://h-bole-ai-pose-gallery.ai-pose-gallery-zh.workers.dev/studio) | Character references and composition with local ComfyUI support |
 | [TIDAL · Water & Imagination](https://h-bole.github.io/tidal-lab/) | Visual experiments with water and seas of clouds |
